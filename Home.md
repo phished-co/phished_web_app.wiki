@@ -6,7 +6,7 @@
 ---
 Phished Co. is a non-profit organization with the charitable purpose of advancing digital education through structured teaching and learning.
 
-Phished is a platform where users learn how to protect themselves and loved ones from modern-day phishing attacks.
+Phished is a platform where users learn how to protect themselves and loved ones from modern-day phishing attacks. Users can create a customized phishing campaign to prepare and train their friends and family.
 
 ## Getting Started
 
