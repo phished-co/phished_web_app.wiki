@@ -14,7 +14,7 @@
 ---
 Phished Co. is a non-profit organization with the charitable purpose of advancing digital education through structured teaching and learning.
 
-Phished is a platform where users learn how to protect themselves and loved ones from modern-day phishing attacks. Users can create a customized phishing campaign to prepare and train their friends and family.
+Protect your friends and family from phishing attacks by phishing them yourself.
 
 ## Getting Started
 
@@ -25,6 +25,7 @@ Phished is a platform where users learn how to protect themselves and loved ones
 5. Type ```git clone```, and then paste the URL you copied earlier.
 6. Press **Enter** (**Return** on Mac) to create the clone.
 7. In Terminal, navigate to the root directory of the clone.
-8. Type ```npm install``` and press **Enter**.
-9. Type ```npm run dev``` and press **Enter**.
-10. In a web browser, navigate to ```http://localhost:3000/```.
+8. Type ```yarn install``` and press **Enter**.
+9. Type ```yarn build``` and press **Enter**.
+10. Type ```yarn dev``` and press **Enter**. 
+11. In a web browser, navigate to ```http://localhost:3000/```.
