@@ -12,9 +12,11 @@
 [Phished Workspace](https://www.craft.do/s/bAaIIkMIcH9bWY)
 
 ---
-Phished Co. is a non-profit organization with the charitable purpose of advancing digital education through structured teaching and learning.
+# Phished
 
 Protect your friends and family from phishing attacks by phishing them yourself.
+
+Phished Co. is a non-profit organization with the charitable purpose of advancing digital education through structured teaching and learning.
 
 ## Getting Started
 
