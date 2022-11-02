@@ -1,4 +1,3 @@
----
 [Timeline](https://www.figma.com/file/ehLJKNCAuKP6tqXbUkHWRZ/Timeline?node-id=0%3A1)
 
 [Figma](https://www.figma.com/files/project/66517397/UI-and-UX?fuid=918732347966224524)
@@ -31,3 +30,7 @@ Phished Co. is a non-profit organization with the charitable purpose of advancin
 9. Type ```yarn build``` and press **Enter**.
 10. Type ```yarn dev``` and press **Enter**. 
 11. In a web browser, navigate to ```http://localhost:3000/```.
+
+---
+
+![Phished Homepage](https://cdn.discordapp.com/attachments/1017991427315212374/1037425885743165510/phished-screenshot.webp)
